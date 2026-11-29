@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "nom": "Nichoir du préau",
+    "description": "Nichoir installé par le groupe 1",
+    "dateInstallation": "2026-12-04",
+    "emplacement": { "x": 42, "y": 65, "description": "Dans l'arbre à côté du préau" },
+    "photos": [
+      { "id": 1, "url": "COLLER_ICI_L_URL_D_UNE_PHOTO", "date": "2026-12-04T09:12:00", "description": "Une mésange entre dans le nichoir" },
+      { "id": 2, "url": "COLLER_ICI_L_URL_D_UNE_PHOTO", "date": "2026-12-04T11:40:00", "description": "Le nichoir vu de face" }
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Nichoir du potager",
+    "description": "Nichoir installé par le groupe 2",
+    "dateInstallation": "2026-12-04",
+    "emplacement": { "x": 18, "y": 30, "description": "Sur le mur du potager" },
+    "photos": [
+      { "id": 3, "url": "COLLER_ICI_L_URL_D_UNE_PHOTO", "date": "2026-12-04T10:05:00", "description": "Un rouge-gorge sur le perchoir" }
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Nichoir de la cour",
+    "description": "Nichoir installé par le groupe 3",
+    "dateInstallation": "2026-12-04",
+    "emplacement": { "x": 55, "y": 20, "description": "Sous le toit de la cour" },
+    "photos": [
+      { "id": 4, "url": "COLLER_ICI_L_URL_D_UNE_PHOTO", "date": "2026-12-04T08:47:00", "description": "Deux mésanges à l'entrée" }
+    ]
+  },
+  {
+    "id": 4,
+    "nom": "Nichoir du parking",
+    "description": "Nichoir installé par le groupe 4",
+    "dateInstallation": "2026-12-04",
+    "emplacement": { "x": 80, "y": 75, "description": "Dans la haie du parking" },
+    "photos": []
+  },
+  {
+    "id": 5,
+    "nom": "Nichoir de la bibliothèque",
+    "description": "Nichoir installé par le groupe 5",
+    "dateInstallation": "2026-12-04",
+    "emplacement": { "x": 70, "y": 45, "description": "Devant la fenêtre de la bibliothèque" },
+    "photos": [
+      { "id": 5, "url": "COLLER_ICI_L_URL_D_UNE_PHOTO", "date": "2026-12-04T13:22:00", "description": "Un moineau sur le toit du nichoir" }
+    ]
+  }
+]

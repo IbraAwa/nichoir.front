@@ -1,0 +1,77 @@
+/* À vous : remplacez ces couleurs par celles de l'école */
+:root {
+  --couleur-principale: #2EAC66;
+  --couleur-secondaire: #3D2A82;
+  --fond: #F6F7F4;
+  --texte: #222222;
+  --carte: #FFFFFF;
+  --police: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police);
+  background-color: var(--fond);
+  color: var(--texte);
+}
+
+header {
+  background-color: var(--couleur-principale);
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* La liste des cartes : flexbox */
+.liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.carte {
+  background-color: var(--carte);
+  border-radius: 12px;
+  padding: 16px;
+  width: 300px;
+  margin: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.carte img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.bouton {
+  background-color: var(--couleur-secondaire);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  margin: 0 8px 16px 0;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
