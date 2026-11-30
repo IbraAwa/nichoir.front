@@ -17,7 +17,7 @@ nichoir.front/
 ├── index.html          la page d'accueil
 ├── htmls/              les autres pages
 ├── styles/style.css    le CSS
-├── scripts/main.js     un exemple de fetch et un exemple de bouton
+├── scripts/main.js     un bouton compteur et un exemple de fetch
 └── data/nichoirs.json  les données, en attendant l'API de jeudi
 ```
 
